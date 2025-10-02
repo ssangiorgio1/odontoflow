@@ -1,0 +1,1004 @@
+{
+  "pacientes": [
+    {
+      "id": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "nombre": "Dr. Noelia ",
+      "apellido": "Delgado",
+      "dni": "46162752",
+      "email": "prueba@prueba.com",
+      "telefono": "+34 91 123 45 67",
+      "fechaAlta": "2025-08-12T14:59:14.553Z"
+    },
+    {
+      "id": "3574dfd4-78d0-4d06-8648-9fa0589f168b",
+      "nombre": "Joaquin Leandro",
+      "apellido": "Delgado",
+      "dni": "46162752",
+      "email": "joacosangiorgio1@gmail.com",
+      "telefono": "+34 91 123 45 67",
+      "fechaAlta": "2025-08-20T16:41:17.037Z"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "a1",
+      "title": "Control",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "Control trimestral",
+      "dateISO": "2025-08-12T10:00:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "a2",
+      "title": "Profilaxis",
+      "patientId": "2",
+      "professional": "Dra. Gómez",
+      "reason": "Limpieza",
+      "dateISO": "2025-08-13T12:30:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 2"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-13T13:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "_UVOiWv"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-13T14:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "SHwy_mH"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "ptxMZUq"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "sTQkIvE"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "baIHfqI"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "tuRqcj0"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "i1P3q4q"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-17T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "AbdNFhw"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "d7yS2ur"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "2HSF4EH"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T13:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "ZxJVwLi"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "3AyMTsa"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "wzdathT"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "9es0wKb"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "VyYkWyP"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "EMvjFp2"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "lYtLXrO"
+    },
+    {
+      "title": "Turno",
+      "patientId": "1",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "XWELq_P"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-12T14:59:21.407Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "4moR5jE"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-12T14:59:22.298Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "arx2jss"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-12T14:59:22.691Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "SSVYvru"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-12T14:59:22.802Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "xEkHf42"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-15T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "v_dH26B"
+    },
+    {
+      "title": "Turno",
+      "patientId": "2",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-16T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "136ZNZw"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-13T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1",
+      "id": "PuV_L6-"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-13T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "-uWUOm8"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-14T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "3whqOxK"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-12T17:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "XAaO_O0"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:02:49.188Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "JoftIPA"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:02:50.990Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "Sz63afe"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:02:51.482Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "dL3hpE8"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:02:51.642Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "yDV2iHs"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:02:52.698Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "lBl2ZfA"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-20T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "uo9uOsV"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-22T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "U3n7Eu0"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-23T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "xTXWU0x"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-18T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "RKEKmeI"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T15:36:46.165Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "cbUrDo4"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-19T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "LoTDK3-"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-08-25T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1",
+      "id": "MkM3pH1"
+    },
+    {
+      "id": "2a4c4279-7d14-43b9-80d5-321742419819",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-03T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "10ac052a-f467-4386-a2f1-6473d69c9892",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-03T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "d5e1f88f-a093-4f82-96f8-8fa1dcd0b744",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-01T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "d57c88b0-e5f9-433c-98ae-f5837c12f646",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-01T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "4a94fe49-684a-4d78-8e3e-b2965211d993",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-02T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "cancelled",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "5bba5b02-433c-43dd-8432-b0e6b5854aa5",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-04T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "3bf04538-d87b-4d56-8018-417d0e11849d",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-04T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1"
+    },
+    {
+      "id": "973fa8bb-8cfc-4f98-a20b-83a2f48fb284",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-04T14:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-02T14:08:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "2Comok6"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-04T20:30:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 30",
+      "id": "2nyuzQ6"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-05T03:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "NWSuBlz"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-05T03:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "AgQ8PCF"
+    },
+    {
+      "title": "Turno",
+      "patientId": "3574dfd4-78d0-4d06-8648-9fa0589f168b",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-02T15:37:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "1w_1V6z"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-02T16:37:00.000Z",
+      "durationMin": 90,
+      "status": "checked_in",
+      "location": "Consultorio 1",
+      "id": "sQNildw"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-02T14:42:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "56BS9mh"
+    },
+    {
+      "id": "cb1ca623-3e14-4d79-a230-ba04eaaf5ebb",
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-02T12:00:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-08T17:00:00.000Z",
+      "durationMin": 45,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "NLMNLzF"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Gómez",
+      "reason": "",
+      "dateISO": "2025-09-07T11:00:00.000Z",
+      "durationMin": 30,
+      "status": "pending",
+      "location": "Consultorio 1",
+      "id": "FByiWr2"
+    },
+    {
+      "title": "Turno",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "professional": "Dra. Rodríguez",
+      "reason": "",
+      "dateISO": "2025-09-04T15:30:00.000Z",
+      "durationMin": 30,
+      "status": "confirmed",
+      "location": "Consultorio 1",
+      "id": "1AYq5jv"
+    }
+  ],
+  "odontograms": [
+    {
+      "id": "1",
+      "patientId": "1",
+      "records": {
+        "17": {
+          "tooth": 17,
+          "surfaces": {
+            "M": "healthy",
+            "O": "healthy"
+          },
+          "updatedAt": "2025-08-10T00:00:00.000Z"
+        },
+        "18": {
+          "tooth": 18,
+          "surfaces": {
+            "M": "healthy",
+            "O": "caries"
+          },
+          "updatedAt": "2025-08-10T00:00:00.000Z"
+        }
+      },
+      "createdAt": "2025-08-10T00:00:00.000Z",
+      "updatedAt": "2025-08-10T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "patientId": "2",
+      "records": {
+        "28": {
+          "tooth": 28,
+          "surfaces": {
+            "M": "caries",
+            "O": "restoration"
+          },
+          "updatedAt": "2025-08-11T00:00:00.000Z"
+        }
+      },
+      "createdAt": "2025-08-11T00:00:00.000Z",
+      "updatedAt": "2025-08-11T00:00:00.000Z"
+    },
+    {
+      "id": "1ffb64f7-576d-4ccd-881e-a2a76bb0e551",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "records": {
+        "11": {
+          "tooth": 11,
+          "surfaces": {
+            "L": "SANO"
+          },
+          "updatedAt": "2025-09-09T02:35:23.223Z"
+        },
+        "12": {
+          "tooth": 12,
+          "surfaces": {
+            "D": "endodontics"
+          },
+          "updatedAt": "2025-09-09T02:35:14.191Z"
+        },
+        "13": {
+          "tooth": 13,
+          "surfaces": {
+            "M": "extraction-indicated"
+          },
+          "updatedAt": "2025-08-26T11:51:53.680Z"
+        },
+        "14": {
+          "tooth": 14,
+          "surfaces": {
+            "O": "caries"
+          },
+          "updatedAt": "2025-08-19T15:00:18.345Z"
+        },
+        "15": {
+          "tooth": 15,
+          "surfaces": {
+            "M": "caries"
+          },
+          "updatedAt": "2025-08-19T15:33:48.913Z"
+        },
+        "16": {
+          "tooth": 16,
+          "surfaces": {
+            "D": "Careado",
+            "L": "extraction-indicated",
+            "M": "Careado",
+            "O": "implant",
+            "B": "implant"
+          },
+          "updatedAt": "2025-08-26T12:17:16.404Z"
+        },
+        "17": {
+          "tooth": 17,
+          "surfaces": {
+            "M": "SANO",
+            "L": "SANO"
+          },
+          "updatedAt": "2025-08-20T16:38:30.368Z"
+        },
+        "18": {
+          "tooth": 18,
+          "surfaces": {
+            "O": "crown",
+            "B": "crown",
+            "D": "restoration",
+            "M": "SANO"
+          },
+          "updatedAt": "2025-09-09T02:35:25.706Z"
+        },
+        "26": {
+          "tooth": 26,
+          "surfaces": {
+            "M": "restoration",
+            "L": "caries"
+          },
+          "updatedAt": "2025-08-19T15:04:59.720Z"
+        },
+        "27": {
+          "tooth": 27,
+          "surfaces": {
+            "M": "caries",
+            "L": "caries"
+          },
+          "updatedAt": "2025-08-19T15:06:22.350Z"
+        },
+        "42": {
+          "tooth": 42,
+          "surfaces": {
+            "L": "extraction-indicated",
+            "M": "extraction-indicated",
+            "B": "extraction-indicated",
+            "D": "extraction-indicated",
+            "O": "extraction-indicated"
+          },
+          "updatedAt": "2025-08-20T16:57:25.321Z"
+        }
+      },
+      "createdAt": "2025-08-19T14:38:49.918Z",
+      "updatedAt": "2025-09-09T02:35:25.706Z"
+    },
+    {
+      "id": "5c175700-5b83-4f83-b7f8-ed59bca2df77",
+      "patientId": "8be0b426-09c9-4fbf-8a52-64c953b90356",
+      "records": {
+        "38": {
+          "tooth": 38,
+          "surfaces": {
+            "M": "missing",
+            "L": "crown",
+            "B": "extraction-indicated",
+            "O": "endodontics",
+            "D": "crown"
+          },
+          "updatedAt": "2025-08-19T14:39:07.778Z"
+        }
+      },
+      "createdAt": "2025-08-19T14:38:49.921Z",
+      "updatedAt": "2025-08-19T14:39:07.778Z"
+    },
+    {
+      "id": "51f6dbec-ccca-49e4-ba65-ace991dca5dc",
+      "patientId": "ca79c11f-1780-4b87-ac86-827f410de0ef",
+      "records": {
+        "14": {
+          "tooth": 14,
+          "surfaces": {
+            "M": "Careado",
+            "D": "SANO",
+            "L": "Careado"
+          },
+          "updatedAt": "2025-08-29T15:35:59.340Z"
+        },
+        "15": {
+          "tooth": 15,
+          "surfaces": {
+            "L": "endodontics"
+          },
+          "updatedAt": "2025-08-19T15:05:03.210Z"
+        },
+        "16": {
+          "tooth": 16,
+          "surfaces": {
+            "M": "healthy"
+          },
+          "updatedAt": "2025-08-19T15:35:34.518Z"
+        },
+        "17": {
+          "tooth": 17,
+          "surfaces": {
+            "L": "Careado",
+            "M": "endodontics",
+            "D": "endodontics",
+            "B": "healthy"
+          },
+          "updatedAt": "2025-08-20T16:41:04.460Z"
+        },
+        "18": {
+          "tooth": 18,
+          "surfaces": {
+            "M": "crown",
+            "L": "crown",
+            "D": "crown"
+          },
+          "updatedAt": "2025-08-20T16:39:36.411Z"
+        },
+        "38": {
+          "tooth": 38,
+          "surfaces": {
+            "O": "caries"
+          },
+          "updatedAt": "2025-08-19T15:06:26.820Z"
+        }
+      },
+      "createdAt": "2025-08-19T15:04:43.423Z",
+      "updatedAt": "2025-08-29T15:35:59.340Z"
+    },
+    {
+      "id": "c0c9685e-2d16-4f0f-8978-554afc24ca0c",
+      "patientId": "ca79c11f-1780-4b87-ac86-827f410de0ef",
+      "records": {
+        "16": {
+          "tooth": 16,
+          "surfaces": {
+            "L": "caries"
+          },
+          "updatedAt": "2025-08-19T15:04:44.853Z"
+        },
+        "45": {
+          "tooth": 45,
+          "surfaces": {
+            "M": "endodontics"
+          },
+          "updatedAt": "2025-08-19T15:04:46.077Z"
+        }
+      },
+      "createdAt": "2025-08-19T15:04:43.425Z",
+      "updatedAt": "2025-08-19T15:04:46.077Z"
+    },
+    {
+      "id": "ebfd7490-e259-4018-bb16-668f7c79b2b9",
+      "patientId": "3574dfd4-78d0-4d06-8648-9fa0589f168b",
+      "records": {
+        "14": {
+          "tooth": 14,
+          "surfaces": {
+            "O": "Careado"
+          },
+          "updatedAt": "2025-08-20T16:52:32.048Z"
+        }
+      },
+      "createdAt": "2025-08-20T16:41:28.918Z",
+      "updatedAt": "2025-08-20T16:52:32.048Z"
+    },
+    {
+      "id": "5fef376e-3793-41e8-a9fa-aa35bfcc980a",
+      "patientId": "3574dfd4-78d0-4d06-8648-9fa0589f168b",
+      "records": {
+        "14": {
+          "tooth": 14,
+          "surfaces": {
+            "L": "Careado"
+          },
+          "updatedAt": "2025-08-20T16:49:17.133Z"
+        },
+        "24": {
+          "tooth": 24,
+          "surfaces": {
+            "O": "SANO"
+          },
+          "updatedAt": "2025-08-20T16:41:33.423Z"
+        }
+      },
+      "createdAt": "2025-08-20T16:41:28.922Z",
+      "updatedAt": "2025-08-20T16:49:17.133Z"
+    },
+    {
+      "pacientes": [
+        {
+          "id": 1,
+          "nombre": "Noelia",
+          "apellido": "Delgado"
+        },
+        {
+          "id": 2,
+          "nombre": "Joaquín",
+          "apellido": "Leandro"
+        }
+      ],
+      "appointments": [],
+      "pagos": [
+        {
+          "id": "p1",
+          "pacienteId": "1",
+          "fecha": "2025-09-07",
+          "metodo": "Efectivo",
+          "concepto": "Consulta general",
+          "monto": 35000,
+          "status": "approved"
+        }
+      ]
+    },
+    {
+      "id": "79cd6bb1-046f-4e01-b462-1bfedc8c4620",
+      "patientId": "h279bHQ",
+      "records": {},
+      "createdAt": "2025-09-07T21:22:07.959Z",
+      "updatedAt": "2025-09-07T21:22:07.959Z"
+    }
+  ]
+}
